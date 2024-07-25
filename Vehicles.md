@@ -21,4 +21,4 @@ Vehicle files are placed in `Documents/OpenTrainER/vehicles`.
 }
 ```
 
-Each vehicle component has its own settings (see [Vehicle Components](Vehicle Components)). Every vehicle needs at least a VehiclePhysicsComponent and some DriverComponent.
+Each vehicle component has its own settings (see [Vehicle Components](https://github.com/lexag/OpenTrainER/wiki/Vehicle%20Components)). Every vehicle needs at least a VehiclePhysicsComponent and some DriverComponent.
